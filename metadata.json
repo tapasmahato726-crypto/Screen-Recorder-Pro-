@@ -1,0 +1,6 @@
+{
+  "name": "Screen Recorder Pro",
+  "description": "Professional screen recorder with MediaProjection, video library, and dark theme by Shambhu Nath Mahato.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
